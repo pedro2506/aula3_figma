@@ -1,0 +1,33 @@
+body{
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  height: 100vh;
+  background: #353535;
+}
+
+.card{
+  width: 37.5rem;
+  height: 21.874rem;
+
+  border-radius: 3.125rem;
+  background: rgba(255, 255, 255, 0.10);
+  overflow: hidden;
+
+.content{
+
+ position: relative;
+ left: 300px;
+ width: 21.5625rem;
+ height: 21.875rem;
+ 
+ background: #d9d9d9;
+ box-shadow: -9px -4px 21.2px -7px rgba(0,0,0,0.25);
+}
+
+.texto{
+
+ display: flex;
+ flex-direction: column;
+ padding: 30px;
+}
